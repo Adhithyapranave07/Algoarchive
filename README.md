@@ -1,4 +1,4 @@
-# 🚀 CodeIntuit - DSA Learning Platform
+# 🚀 AlgoArchive - DSA Learning Platform
 
 ![CodeIntuit Banner](https://img.shields.io/badge/DSA-Learning%20Platform-7c3aed?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=for-the-badge&logo=react)
